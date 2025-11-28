@@ -5,6 +5,27 @@ const animacao = document.getElementById("animacao");
 const botaoAnimar = document.getElementById("carrinho");
 const listaCarrinhoEl = document.getElementById("lista-carrinho");
 const botaoLimpar = document.getElementById("limpar");
+const saborlanche = document.getElementById("sabor-pizza")
+
+function exibirAlerta(mensagem, tipo = 'success', duracao = 3000) {
+    const container = document.getElementById('alertContainer');
+    if (!container) return;
+
+    const alerta = document.createElement('div');
+    alerta.className = `alert alert-${tipo} alert-dismissible fade show`;
+    alerta.setAttribute('role', 'alert');
+    alerta.innerHTML = `
+        ${mensagem}
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    `;
+
+    container.appendChild(alerta);
+
+    setTimeout(() => {
+        alerta.classList.add('fade-out');
+        setTimeout(() => alerta.remove(), 300); 
+    }, duracao);
+}
 
 function atualizarCarrinho() {
     if (!listaCarrinhoEl) return;
@@ -38,6 +59,7 @@ function adicionarAoCarrinho(nome) {
     carrinho.push(nome);
     atualizarCarrinho();
     abrirCarrinho();
+    exibirAlerta(`✓ ${nome} adicionado ao carrinho com sucesso!`);
 }
 
 function limparCarrinho() {
@@ -70,7 +92,7 @@ if (botaoAnimar) {
     });
 }
 
-document.querySelectorAll('.lanche, .pedido').forEach(btn => {
+document.querySelectorAll('.lanche:not(.pizza), .pedido').forEach(btn => {
     btn.addEventListener('click', (e) => {
         e.preventDefault();
         const card = btn.closest('.card');
@@ -112,4 +134,14 @@ document.body.addEventListener('click', function(e) {
     }
 });
 
+if (saborlanche) {
+    saborlanche.addEventListener('click', () => {
+        const sabor = document.getElementById("saborPizza");
+        const pedido = `${sabor ? sabor.value : 'Indefinido'}`;
+        adicionarAoCarrinho(pedido);
+
+        const modal = bootstrap.Modal.getInstance(document.getElementById('modalPizza'));
+        modal.hide();
+    });
+}
 atualizarCarrinho();

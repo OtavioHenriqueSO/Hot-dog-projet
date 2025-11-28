@@ -16,6 +16,9 @@
 
     <header class="container-fluid bg-color text-white py-3 px-0">
 
+        <div id="alertContainer" style="position: fixed; top: 20px; right: 20px; z-index: 10000; max-width: 400px;">
+        </div>
+
         <div class="row align-items-center justify-content-between mx-0 px-0">
 
             <div class="col-auto">
@@ -46,8 +49,7 @@
 
             <div class="col">
                 <div class="card hot-dog">
-                    <img src="https://imgs.search.brave.com/MhGpaLZd2Nn8wVRb5oj3C4CGilkZWsNMSNRo5_e_qZo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dG5oMS5jb20uYnIv/dmFyaWVkYWRlcy93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8w/OS9GaW0tZGUtdW0t/Y2xhc3NpY28tZ292/ZXJuby1wcm9pYmUt/YS12ZW5kYS1kZS1j/YWNob3Jyb3MtcXVl/bnRlcy1uby1wYWlz/LTc1MHgzNzUucG5n"
-                        class="card-img-top" alt="...">
+                    <img src="img/cachorro-quente.webp" class="card-img-top" alt="...">
                     <div class="card-body">
                         <h5 class="card-title">Hot-Dog Frango</h5>
                         <p class="card-text">Pão,salsicha,milho, alface,batata palha,frango e molhos</p>
@@ -58,11 +60,11 @@
 
             <div class="col">
                 <div class="card hot-dog">
-                    <img src="https://imgs.search.brave.com/MhGpaLZd2Nn8wVRb5oj3C4CGilkZWsNMSNRo5_e_qZo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dG5oMS5jb20uYnIv/dmFyaWVkYWRlcy93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8w/OS9GaW0tZGUtdW0t/Y2xhc3NpY28tZ292/ZXJuby1wcm9pYmUt/YS12ZW5kYS1kZS1j/YWNob3Jyb3MtcXVl/bnRlcy1uby1wYWlz/LTc1MHgzNzUucG5n"
-                        class="card-img-top" alt="...">
+                    <img src="img/hot-dog.webp" class="card-img-top" alt="...">
                     <div class="card-body">
                         <h5 class="card-title">Hot-Dog Carne</h5>
-                        <p class="card-text">Pão,salsicha,<br>milho, alface,batata palha,Carne e molhos</p>
+                        <p class="card-text">Pão,salsicha,<br>milho, alface, batata palha
+                            ,Carne e molhos</p>
                         <a href="#" class="btn btn-primary lanche">Adicionar ao carrinho</a>
                     </div>
                 </div>
@@ -76,7 +78,11 @@
                         <h5 class="card-title">Hot-Dog Pizza</h5>
                         <p class="card-text">Pão,salsicha,milho, alface,batata palha,frango <br>obs: Carne,frango ou
                             Misto</p>
-                        <a href="#" class="btn btn-primary lanche">Adicionar ao carrinho</a>
+                        <a href="#" class="btn btn-primary lanche pizza" data-bs-toggle="modal"
+                            data-bs-target="#modalPizza">
+                            Adicionar ao carrinho
+                        </a>
+
                     </div>
                 </div>
             </div>
@@ -84,8 +90,7 @@
 
             <div class="col">
                 <div class="card hot-dog">
-                    <img src="https://imgs.search.brave.com/MhGpaLZd2Nn8wVRb5oj3C4CGilkZWsNMSNRo5_e_qZo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dG5oMS5jb20uYnIv/dmFyaWVkYWRlcy93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8w/OS9GaW0tZGUtdW0t/Y2xhc3NpY28tZ292/ZXJuby1wcm9pYmUt/YS12ZW5kYS1kZS1j/YWNob3Jyb3MtcXVl/bnRlcy1uby1wYWlz/LTc1MHgzNzUucG5n"
-                        class="card-img-top" alt="...">
+                    <img src="img/hot-dog-img.webp" class="card-img-top" alt="...">
                     <div class="card-body">
                         <h5 class="card-title">Hot-Dog Tradicional 1 salsicha</h5>
                         <p class="card-text">Pão,salsicha,milho, alface,batata palha e molhos</p>
@@ -97,8 +102,8 @@
 
             <div class="col">
                 <div class="card hot-dog">
-                    <img src="https://imgs.search.brave.com/MhGpaLZd2Nn8wVRb5oj3C4CGilkZWsNMSNRo5_e_qZo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dG5oMS5jb20uYnIv/dmFyaWVkYWRlcy93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8w/OS9GaW0tZGUtdW0t/Y2xhc3NpY28tZ292/ZXJuby1wcm9pYmUt/YS12ZW5kYS1kZS1j/YWNob3Jyb3MtcXVl/bnRlcy1uby1wYWlz/LTc1MHgzNzUucG5n"
-                        class="card-img-top" alt="...">
+                    <img src="img/vista-frontal-minimalista-de-cachorro-quente-e-picles.jpg" class="card-img-top"
+                        alt="...">
                     <div class="card-body">
                         <h5 class="card-title">Hot-Dog Tradicional 2 salsicha</h5>
                         <p class="card-text">Pão,salsicha,milho, alface,batata palha e molhos</p>
@@ -110,7 +115,7 @@
 
             <div class="col">
                 <div class="card hot-dog">
-                    <img src="https://imgs.search.brave.com/MhGpaLZd2Nn8wVRb5oj3C4CGilkZWsNMSNRo5_e_qZo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dG5oMS5jb20uYnIv/dmFyaWVkYWRlcy93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8w/OS9GaW0tZGUtdW0t/Y2xhc3NpY28tZ292/ZXJuby1wcm9pYmUt/YS12ZW5kYS1kZS1j/YWNob3Jyb3MtcXVl/bnRlcy1uby1wYWlz/LTc1MHgzNzUucG5n"
+                    <img src="img/cachorro-quente-classico-com-ketchup-e-molho-de-mostarda-isolado-em-fundo-branco.jpg"
                         class="card-img-top" alt="...">
                     <div class="card-body">
                         <h5 class="card-title">Hot-Dog Misto</h5>
@@ -210,6 +215,36 @@
                 <p class="mb-0">© 2025 Hot-Dog Brasília</p>
             </div>
         </div>
+
+
+
+        <div class="modal fade" id="modalPizza" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h5 class="modal-title">Escolha o sabor da Pizza</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <label class="form-label fw-bold">Selecione o sabor:</label>
+                        <select id="saborPizza" class="form-select">
+                            <option value="Pizza de Carne">Carne</option>
+                            <option value="Pizza de Frango">Frango</option>
+                            <option value="Pizza Misto">Misto</option>
+                        </select>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button class="btn btn-primary" id="sabor-pizza">Adicionar ao carrinho</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
     </footer>
 
     <script src="hot-dog.js"></script>
