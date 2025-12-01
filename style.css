@@ -1,257 +1,234 @@
+:root{
+    --radius: 8px; /* padrão de borda para o site */
+    --card-radius: 12px;
+    --accent: #fca311;
+    --primary: #14213d;
+}
+
 body {
     background-color: #f7f7f7;
 }
 
+/* =============================
+      CARDÁPIO MINIMALISTA
+============================= */
 
-h1 , h2 {
-    margin-top: 20px;
+.cardapio-min {
+    padding: 60px 0;
 }
 
-header h1 {
-    font-size: 28px;
-    font-weight: 700
-    
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 40px;
 }
 
-
-
-@keyframes entrar {
-    from {
-        transform: translateX(100%);
-    }
-    to {
-        transform: translateX(0);
-    }
-}
-@keyframes sair {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(100%);
-    }
-}
-
-.finalizar-pedido {
-    position: fixed;
-    right: 0;
-    width: 300px;
-    height: 400px;
-    background-color: #ffffff;
-    border-left: 3px solid #ccc;
-    padding: 20px;
-    overflow-y: auto;
-    z-index: 9999;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    box-shadow: -3px 0 8px rgba(0,0,0,0.2);
-    text-align: right;
-}
-.fim-pedido{
-    padding: 10px 20px;
-    background-color: #14213d;
-    color: #ffff;
-    font-weight: bold;
-    margin-left: 15px;
-    border: none;
-    border-radius: 5px;
-    text-decoration: none;
-    transition: background-color 0.3s;
-}
-.fim-pedido:hover {
-    background-color: green;
-    color: #14213d;
-}
-
-#lista-carrinho {
-    padding: 15px;
-    display: none;
-    list-style: none;
-    margin: 0;
-    max-height: 240px;
-    overflow-y: auto;
-}
-.elemento-animado {
-    transform: translateX(100%);
-}
-.elemento-animado.entrar {
-    animation: entrar 0.35s forwards;
-}
-.elemento-animado.sair {
-    animation: sair 0.35s forwards;
-}
-
-
-.bg-color {
-    background: linear-gradient(90deg, #14213d 0%, #1a1f3b 100%);
-
-}
-
-
-.menu a {
-    color: whitesmoke;
-    text-decoration: none;
-    margin-left: 15px;
-    padding: 8px 12px;
-    font-weight: bold;
-    transition: 0.2s;
-}
-
-.menu a:hover {
-    color: #ffcc00
-}
-
-
-.cadarpio h1 {
+.titulo-secao h2 {
     font-size: 32px;
     font-weight: 700;
     color: #14213d;
-    margin-bottom: 25px;
-    text-align: center;
 }
 
-.cadarpio h1::after {
-    content: "";
-    width: 80px;
-    height: 4px;
-    background: #fca311;
-    display: block;
-    margin: 10px auto 0;
-    border-radius: 2px;
+.titulo-secao p {
+    color: #555;
+    margin-top: 5px;
+    font-size: 16px;
 }
 
+/* Card minimalista */
 
-.hot-dog{
-    background-color: white;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    border-top: 2px solid #fca311;
-    border-radius: 6px;
-    height: 100%;
-    text-align: center;
+.card-min {
+    background: #fff;
+    border-radius: var(--card-radius);
     padding: 20px;
-    transition: transform 0.2s, box-shadow 0.2s;
+    text-align: center;
+    border: 1px solid #eee;
+    transition: .25s;
 }
-.hot-dog:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+
+.card-min:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.09);
 }
-.card-title {
-    margin-bottom: 10px;
-    color: #14213d;
-    font-weight: bold;
-    margin: 10px;
-}
-.card.hot-dog img {
+
+/* Imagens organizadas */
+
+.img-wrap {
     width: 100%;
-    height: 200px; 
-    object-fit: cover;
-    border-radius: 6px;
-}
-@media (max-width: 980px) {
-    .card.hot-dog img {
-        height: 150px;
-        object-fit: contain;
-    }
-}
-
-
-
-#carouselRefrigerantes {
-    max-width: 700px;    
-    margin: 60px auto; 
-    border-top: 2px solid #fca311; 
-}
-
-#carouselRefrigerantes .carousel-inner {
-    border-radius: 12px;
+    height: 180px;
     overflow: hidden;
-    background: #ffffff;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fafafa;
 }
 
-#carouselRefrigerantes .carousel-item img {
+.img-wrap img {
     width: 100%;
-    height: 320px;    
+    height: 100%;
     object-fit: contain;
-    background-color: #fff;
-    padding: 25px;       
 }
 
+/* Textos */
 
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
-    filter: invert(1);     
-    width: 35px;
-    height: 35px;
-}
-
-
-.carousel-control-prev,
-.carousel-control-next {
-    width: 10%;
-}
-.refri {
-    color: #14213d;
-    font-weight: bold;
-    margin: 20px;
-}
-.valor {
-    color: #fca311;
-    font-weight: bold;
-    margin: 10px;
+.card-min h3 {
     font-size: 20px;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #14213d;
 }
 
-.pedido {
-    padding: 10px 20px;
-    background-color: #fca311;
+.card-min p {
+    font-size: 14px;
+    color: #666;
+    margin: 8px 0 18px 0;
+}
+
+/* Botão minimalista */
+
+.btn-min {
+    background: var(--accent);
     color: #14213d;
-    font-weight: bold;
-    margin: 15px;
     border: none;
-    border-radius: 5px;
-    text-decoration: none;
-    transition: background-color 0.3s;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: .3s;
 }
-.lanche {
-    padding: 10px 20px;
-    background-color: #fca311;
-    color: #14213d;
-    font-weight: bold;
-    border: none;
-    border-radius: 4px;
-    text-decoration: none;
-    transition: background-color 0.4s;
+
+.btn-min:hover {
+    background: #14213d;
+    color: #fff;
 }
-.lanche:hover, .pedido:hover {
-    background-color: #14213d;
-    color: #ffffff;
+
+
+
+/* HEADER CLEAN */
+.custom-nav {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
 }
-.alert {
-    animation: deslizarEntrada 0.3s ease-in-out;
+
+.nav-link-custom {
+    font-weight: 500;
+    color: #333 !important;
+    transition: .2s;
 }
-@keyframes deslizarEntrada {
-    from {
-        transform: translateX(400px);
-        opacity: 0;
+
+.nav-link-custom:hover {
+    color: #fca311 !important;
+}
+
+.navbar-brand {
+    font-size: 22px !important;
+}
+
+/* HERO MINIMALISTA */
+.hero-section {
+    padding: 120px 0 80px; /* espaço bonito + compensação do header fixo */
+    background: #f8f9fa; /* cinza MUITO suave, estilo iFood */
+}
+
+.hero-title {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #14213d; /* azul strong clean */
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: #555;
+    margin-top: 10px;
+}
+
+.hero-btn {
+    background-color: var(--accent);
+    color: white;
+    padding: 10px 28px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.hero-btn:hover {
+    background-color: #e08c0d;
+    color: #fff;
+}
+.hero-carrossel .carousel-inner {
+    border-radius: var(--radius);
+    overflow: hidden; /* garante que a imagem fique contida */
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.hero-carrossel .carousel-item img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 0; /* container já tem border-radius */
+}
+
+
+.destaques h2 {
+    font-size: 2rem;
+}
+
+.destaques i {
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .hero-carrossel img {
+        height: 260px;
     }
-    to {
-        transform: translateX(0);
-        opacity: 1;
+}
+
+/* Cardápio estilo iFood */
+
+#cardapio h2 {
+    font-size: 2.2rem;
+}
+
+.card-produto {
+    border-radius: var(--card-radius);
+    overflow: hidden;
+    transition: transform .2s ease, box-shadow .2s ease;
+    background-color: #fff;
+}
+
+.card-produto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.produto-img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.preco {
+    font-size: 1.1rem;
+    color: #8bd628; /* tonalidade iFood */
+}
+
+@media (max-width: 768px) {
+    .produto-img {
+        height: 150px;
     }
 }
-@keyframes deslizarSaida {
-    from {
-        transform: translateX(0);
-        opacity: 1;
-    }
-    to {
-        transform: translateX(400px);
-        opacity: 0;
-    }
+.carousel-control-prev, .carousel-control-next {
+    width: 7%;
 }
-.alert.fade-out {
-    animation: deslizarSaida 0.3s ease-in-out;
+.carousel-control-prev-icon, .carousel-control-next-icon{
+    background-color: rgba(255,255,255,0.85);
+    background-size: 18px 18px;
+    padding: 8px;
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+/* Mobile: esconder carrossel em telas pequenas para priorizar conteúdo */
+@media (max-width: 576px) {
+    .hero-carrossel { display: none; }
 }
 
