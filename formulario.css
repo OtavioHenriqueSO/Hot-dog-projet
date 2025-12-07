@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(135deg, #ffcc66, #ff7b00);
+}
+
+/* Card */
+.card {
+    background: #ffffffd9;
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 12px;
+    border: 2px solid #ddd;
+    padding: 12px;
+    transition: 0.2s;
+}
+
+.form-control:focus {
+    border-color: #ff7b00;
+    box-shadow: 0 0 5px rgba(255, 115, 0, 0.4);
+}
+
+/* Botão */
+.custom-btn {
+    transition: .25s;
+    border-radius: 12px;
+}
+
+.custom-btn:hover {
+    transform: scale(1.03);
+    background-color: #e66c00 !important;
+}
+
+/* Título */
+h2 {
+    color: #333;
+}
